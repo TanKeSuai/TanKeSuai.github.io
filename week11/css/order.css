@@ -17,6 +17,10 @@ body {
     background-color: transparent !important;
 }
 
+.menu.active {
+    background-color: #111111 !important;
+}
+
 .banner {
     position: relative;
     min-height: 1000px;

@@ -130,7 +130,6 @@ body {
     margin: 0;
 }
 
-
 .DISCOVER-MORE {
     font-family: 'Work Sans', sans-serif;
     font-size: 13px;
@@ -158,13 +157,10 @@ body {
     text-align: center;
 }
 
-
-
 .cards-container {
     display: flex;
     justify-content: center;
     align-items: stretch;
-
 }
 
 .img-box {
@@ -185,7 +181,6 @@ body {
 }
 
 .banner2 h2 {
-
     font-family: 'Lora', serif;
     font-size: 48px;
     line-height: 0.95;
@@ -223,7 +218,6 @@ body {
     align-items: center;
     padding: 0 100px;
     box-sizing: border-box;
-
 }
 
 .banner3 h5 {
@@ -459,18 +453,46 @@ body {
 }
 
 @media (max-width: 1024px) {
-
     .header {
         padding: 20px 30px;
     }
 
-    .menu {
-        display: none;
-    }
-
     .menu-toggle {
         display: flex;
+        align-items: center;
+        justify-content: center;
         cursor: pointer;
+        color: #FFFFFF;
+        font-size: 28px;
+        position: relative;
+        z-index: 1001;
+    }
+
+    .menu {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 28px;
+        position: fixed;
+        top: 0;
+        right: -100%;
+        width: 100%;
+        height: 100vh;
+        background-color: #111111;
+        opacity: 0;
+        transition: all 0.3s ease;
+        z-index: 1000;
+    }
+
+    .menu.active {
+        right: 0;
+        opacity: 1;
+    }
+
+    .menu-home,
+    .menu-item {
+        font-size: 24px;
     }
 
     .order1 {
@@ -481,8 +503,6 @@ body {
         flex-direction: column;
         min-height: auto;
     }
-
-
 
     .background {
         width: 100%;
@@ -593,7 +613,6 @@ body {
 }
 
 @media (max-width: 640px) {
-
     .header {
         padding: 15px 20px;
     }
