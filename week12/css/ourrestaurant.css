@@ -1,0 +1,507 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lora:ital,wght@0,400..700;1,400..700&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+body {
+    margin: 0;
+    background-color: black;
+}
+
+.header {
+    background-color: transparent;
+}
+
+.menu {
+    background-color: transparent;
+}
+
+.menu.active {
+    background-color: #111111;
+}
+
+.banner1 {
+    color: #FFFFFF;
+    display: flex;
+    align-items: stretch;
+    background-color: black;
+    min-height: 100vh;
+    width: 100%;
+    padding: 0;
+    margin: 0;
+}
+
+.RomaliyaRESTAURANT {
+    width: 50%;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 80px 80px 40px 100px;
+    box-sizing: border-box;
+}
+
+.WELCOME {
+    font-family: 'Work Sans', sans-serif;
+    font-size: 11px;
+    letter-spacing: 3px;
+    color: #CCCCCC;
+    margin-bottom: 22px;
+}
+
+.banner1 h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 72px;
+    line-height: 1;
+    letter-spacing: 2px;
+    color: #FFFFFF;
+    margin: 0 0 28px 0;
+}
+
+.banner1 p {
+    font-family: 'Lora', serif;
+    font-size: 13.5px;
+    line-height: 1.8;
+    color: #D0D0D0;
+    max-width: 400px;
+    margin: 0;
+}
+
+.background {
+    width: 50%;
+}
+
+.background img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.banner2 {
+    background-color: #FFFFFF;
+    color: #000000;
+    padding: 90px 40px 60px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    box-sizing: border-box;
+    width: 100%;
+}
+
+.banner2 h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 56px;
+    line-height: 1;
+    letter-spacing: 2px;
+    color: #000000;
+    margin: 0 0 65px 0;
+}
+
+.images-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 90px;
+    width: 100%;
+    max-width: 1100px;
+    margin-bottom: 40px;
+}
+
+.images-box .img-box {
+    width: 230px;
+    height: 290px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.images-box .img-box.center-img {
+    width: 310px;
+    height: 410px;
+}
+
+.images-box .img-box img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.banner3 {
+    background-color: #FFFFFF;
+    color: #000000;
+    padding: 30px 0 0 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.banner3 h2 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 52px;
+    line-height: 1;
+    letter-spacing: 2px;
+    color: #000000;
+    margin: 0 0 14px 0;
+}
+
+.gallery-desc {
+    font-family: 'Lora', serif;
+    font-size: 13.5px;
+    line-height: 1.7;
+    color: #333333;
+    max-width: 600px;
+    padding: 0 20px;
+    margin: 0 0 45px 0;
+}
+
+.food-box {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 0;
+    width: 100%;
+}
+
+.gallery-item {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.banner5 {
+    background-color: #FFFFFF;
+    color: #000000;
+    padding: 110px 40px 100px 40px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.banner5 h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 56px;
+    line-height: 1;
+    letter-spacing: 2px;
+    color: #000000;
+    margin: 0 0 55px 0;
+}
+
+.review-cards {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 28px;
+    width: 100%;
+    max-width: 1060px;
+}
+
+.review-card {
+    flex: 1;
+    background-color: #000000;
+    color: #FFFFFF;
+    min-height: 280px;
+    padding: 45px 25px 40px 25px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+}
+
+.review-card h3 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 1.5px;
+    color: #FFFFFF;
+    margin: 0;
+}
+
+.review-card p {
+    font-family: 'Lora', serif;
+    font-size: 13px;
+    line-height: 1.8;
+    color: #E5E5E5;
+    margin: 20px 0;
+}
+
+.stars {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+}
+
+.stars img {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+    display: block;
+}
+
+
+
+
+@media (max-width: 1024px) {
+    .header {
+        background-color: #000000;
+        padding: 20px 30px;
+    }
+
+    .banner1 {
+        min-height: 680px;
+        background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url('../images6/back.png');
+        background-size: cover;
+        background-position: center;
+        align-items: center;
+    }
+
+    .RomaliyaRESTAURANT {
+        width: 100%;
+        background-color: transparent;
+        padding: 130px 60px 80px 80px;
+        align-items: flex-start;
+        text-align: left;
+    }
+
+    .banner1 h1 {
+        font-size: 64px;
+    }
+
+    .banner1 p {
+        max-width: 440px;
+    }
+
+    .background {
+        display: none;
+    }
+
+
+    .banner2 {
+        padding: 60px 20px 30px 20px;
+    }
+
+    .banner2 h1 {
+        font-size: 46px;
+        margin-bottom: 45px;
+    }
+
+    .images-box {
+        flex-direction: column;
+        gap: 35px;
+        margin-bottom: 30px;
+    }
+
+    .images-box .img-box,
+    .images-box .img-box.center-img {
+        width: 100%;
+        max-width: 360px;
+        height: 400px;
+    }
+
+    .banner3 {
+        padding: 30px 35px 0 35px;
+    }
+
+    .banner3 h2 {
+        font-size: 44px;
+    }
+
+    .food-box {
+        grid-template-columns: repeat(2, 1fr);
+        max-width: 720px;
+        margin: 0 auto;
+    }
+
+    .food-box .gallery-item:nth-child(1) {
+        order: 1;
+    }
+
+    .food-box .gallery-item:nth-child(2) {
+        order: 2;
+    }
+
+    .food-box .gallery-item:nth-child(5) {
+        order: 3;
+    }
+
+    .food-box .gallery-item:nth-child(6) {
+        order: 4;
+    }
+
+    .food-box .gallery-item:nth-child(3) {
+        order: 5;
+    }
+
+    .food-box .gallery-item:nth-child(4) {
+        order: 6;
+    }
+
+    .food-box .gallery-item:nth-child(7) {
+        order: 7;
+    }
+
+    .food-box .gallery-item:nth-child(8) {
+        order: 8;
+    }
+
+    .banner5 {
+        padding: 90px 35px 100px 35px;
+    }
+
+    .banner5 h1 {
+        font-size: 48px;
+        margin-bottom: 50px;
+    }
+
+    .review-cards {
+        flex-direction: column;
+        align-items: center;
+        gap: 65px;
+        max-width: 680px;
+    }
+
+    .review-card {
+        width: 100%;
+        max-width: 100%;
+        min-height: 310px;
+        padding: 55px 35px 50px 35px;
+    }
+
+    .review-card h3 {
+        font-size: 16px;
+    }
+
+    .review-card p {
+        font-size: 13.5px;
+        line-height: 1.9;
+    }
+
+    .stars {
+        gap: 24px;
+    }
+
+    .stars img {
+        width: 24px;
+        height: 24px;
+    }
+
+}
+
+
+@media (max-width: 640px) {
+    .header {
+        padding: 25px 25px;
+    }
+
+    .banner1 {
+        min-height: 460px;
+        background-position: center bottom;
+        align-items: center;
+    }
+
+    .RomaliyaRESTAURANT {
+        padding: 115px 25px 50px 25px;
+    }
+
+    .WELCOME {
+        font-size: 10px;
+        letter-spacing: 2.5px;
+        margin-bottom: 16px;
+    }
+
+    .banner1 h1 {
+        font-size: 58px;
+        line-height: 1.02;
+        margin-bottom: 24px;
+    }
+
+    .banner1 p {
+        font-size: 13.5px;
+        line-height: 1.75;
+        max-width: 320px;
+    }
+
+    .banner2 h1 {
+        font-size: 38px;
+        margin-bottom: 35px;
+    }
+
+    .images-box .img-box,
+    .images-box .img-box.center-img {
+        max-width: 320px;
+        height: 360px;
+    }
+
+    .banner3 {
+        padding: 30px 0 0 0;
+    }
+
+    .banner3 h2 {
+        font-size: 36px;
+    }
+
+    .gallery-desc {
+        font-size: 12.5px;
+        max-width: 320px;
+        margin-bottom: 30px;
+    }
+
+    .food-box {
+        grid-template-columns: 1fr;
+        max-width: 100%;
+    }
+
+    .banner5 {
+        padding: 70px 25px 85px 25px;
+    }
+
+    .banner5 h1 {
+        font-size: 46px;
+        line-height: 1.08;
+        max-width: 280px;
+        margin: 0 auto 40px auto;
+    }
+
+    .review-cards {
+        gap: 45px;
+    }
+
+    .review-card {
+        width: 100%;
+        max-width: 300px;
+        min-height: 290px;
+        padding: 50px 22px 45px 22px;
+    }
+
+    .review-card h3 {
+        font-size: 15px;
+    }
+
+    .review-card p {
+        font-size: 12.5px;
+        line-height: 1.85;
+    }
+
+    .stars {
+        gap: 16px;
+    }
+
+    .stars img {
+        width: 20px;
+        height: 20px;
+    }
+}
