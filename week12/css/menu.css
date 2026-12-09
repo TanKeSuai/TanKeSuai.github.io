@@ -8,7 +8,7 @@ body {
 .banner {
     position: relative;
     min-height: 550px;
-    background-image: url('../images3/back.png');
+    background-image: url('../images/3back.png');
     background-size: cover;
     background-position: center;
     display: flex;
@@ -57,15 +57,15 @@ h6 {
 }
 
 .img-box1 {
-    background-image: url('../images3/food1.png');
+    background-image: url('../images/3food1.png');
 }
 
 .img-box2 {
-    background-image: url('../images3/food2.png');
+    background-image: url('../images/3food2.png');
 }
 
 .img-box3 {
-    background-image: url('../images3/food3.png');
+    background-image: url('../images/3food3.png');
 }
 
 .img-box-content {
@@ -158,7 +158,7 @@ h6 {
     position: relative;
     width: 100%;
     height: 350px;
-    background-image: url('../images3/dessert-bg.png');
+    background-image: url('../images/3dessert-bg.png');
     background-size: cover;
     background-position: center;
     display: flex;
@@ -254,7 +254,7 @@ h6 {
     position: relative;
     width: 100%;
     min-height: 550px;
-    background-image: url('../images3/cocktail-bg.png');
+    background-image: url('../images/3cocktail-bg.png');
     background-size: cover;
     background-position: center;
     display: flex;

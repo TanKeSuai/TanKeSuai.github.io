@@ -266,7 +266,7 @@ body {
 .banner5 {
     position: relative;
     min-height: 750px;
-    background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url('../images5/back2.jpg');
+    background-image: linear-gradient(rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35)), url('../images/5back2.jpg');
     background-size: cover;
     background-position: center;
     display: flex;
@@ -445,7 +445,7 @@ body {
 
     .banner3 {
         min-height: 420px;
-        background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url('../images5/food3.png');
+        background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)), url('../images/5food3.png');
         background-size: cover;
         background-position: center;
     }
